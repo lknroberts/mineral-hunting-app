@@ -66,6 +66,12 @@ src/
   transparency, no rounded corners — iOS rounds them). Expo makes every size from it at build
   time. The original icon artwork in all sizes is kept in `assets/icon-source/`.
 
+## Publishing to the App Store
+
+Step-by-step, with the listing text, privacy answers and review notes ready to paste:
+[docs/APP_STORE.md](docs/APP_STORE.md). The Privacy Policy and Support pages are
+`docs/privacy.html` and `docs/support.html`, served by GitHub Pages.
+
 ## Checks
 
 ```bash

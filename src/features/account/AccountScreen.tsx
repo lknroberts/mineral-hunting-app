@@ -1,10 +1,13 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
+import Constants from 'expo-constants';
 import { router } from 'expo-router';
+import * as WebBrowser from 'expo-web-browser';
 import { useState } from 'react';
 import { ActivityIndicator, Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { SignInButtons } from '../../components/SignInButtons';
+import { links } from '../../config/links';
 import { theme } from '../../config/theme';
 import { describeAuthError, useAuth } from '../../state/auth';
 import { useFavorites } from '../../state/favorites';
@@ -113,7 +116,29 @@ export default function AccountScreen() {
         reports that is no longer kept up to date. Many sites are on private land or are abandoned
         workings. Get permission before visiting and never enter mine openings.
       </Text>
+
+      <Text style={styles.section}>Help & privacy</Text>
+      <LinkRow icon="help-buoy" label="Support" url={links.support} />
+      <LinkRow icon="shield-checkmark" label="Privacy Policy" url={links.privacyPolicy} />
+      <LinkRow icon="globe" label="USGS Mineral Resources Data System" url={links.usgsMrds} />
+      <Text style={styles.version}>Version {Constants.expoConfig?.version ?? '1.0.0'}</Text>
     </ScrollView>
+  );
+}
+
+function LinkRow({ icon, label, url }: { icon: keyof typeof Ionicons.glyphMap; label: string; url: string }) {
+  return (
+    <Pressable
+      style={styles.rowButton}
+      accessibilityRole="link"
+      onPress={() => WebBrowser.openBrowserAsync(url).catch(() => {})}
+    >
+      <View style={styles.linkLabel}>
+        <Ionicons name={icon} size={20} color={theme.accent} />
+        <Text style={styles.rowButtonText}>{label}</Text>
+      </View>
+      <Ionicons name="open-outline" size={18} color={theme.muted} />
+    </Pressable>
   );
 }
 
@@ -155,4 +180,6 @@ const styles = StyleSheet.create({
   error: { fontSize: 14, color: theme.danger },
   section: { fontSize: 13, fontWeight: '700', color: theme.muted, textTransform: 'uppercase', marginTop: 16 },
   body: { fontSize: 14, color: theme.muted, lineHeight: 20 },
+  linkLabel: { flexDirection: 'row', alignItems: 'center', gap: 10, flexShrink: 1 },
+  version: { fontSize: 12, color: theme.muted, textAlign: 'center', marginTop: 8 },
 });
