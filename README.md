@@ -24,7 +24,7 @@ You need a computer (Mac or Windows) with [Node.js](https://nodejs.org) 20+ and 
 **Expo Go** app on your iPhone.
 
 ```bash
-git clone https://github.com/10000Tails/mineral-hunting-app
+git clone https://github.com/lknroberts/mineral-hunting-app
 cd mineral-hunting-app
 npm install
 npx expo start
@@ -65,6 +65,12 @@ src/
 - **Change the app icon** — replace `assets/images/app-icon.png` (1024 × 1024, square, no
   transparency, no rounded corners — iOS rounds them). Expo makes every size from it at build
   time. The original icon artwork in all sizes is kept in `assets/icon-source/`.
+
+## Publishing to the App Store
+
+Step-by-step, with the listing text, privacy answers and review notes ready to paste:
+[docs/APP_STORE.md](docs/APP_STORE.md). The Privacy Policy and Support pages are
+`docs/privacy.html` and `docs/support.html`, served by GitHub Pages.
 
 ## Checks
 
