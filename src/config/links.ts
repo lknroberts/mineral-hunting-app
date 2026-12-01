@@ -3,7 +3,7 @@
  * `docs/`, served by GitHub Pages (see docs/APP_STORE.md, step 1). If you host them
  * somewhere else, change SITE_URL here and the URLs in App Store Connect.
  */
-const SITE_URL = 'https://10000tails.github.io/mineral-hunting-app';
+const SITE_URL = 'https://lknroberts.github.io/mineral-hunting-app';
 
 export const links = {
   privacyPolicy: `${SITE_URL}/privacy.html`,

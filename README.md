@@ -24,7 +24,7 @@ You need a computer (Mac or Windows) with [Node.js](https://nodejs.org) 20+ and 
 **Expo Go** app on your iPhone.
 
 ```bash
-git clone https://github.com/10000Tails/mineral-hunting-app
+git clone https://github.com/lknroberts/mineral-hunting-app
 cd mineral-hunting-app
 npm install
 npx expo start

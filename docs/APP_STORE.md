@@ -25,8 +25,8 @@ the Account tab.
 2. On GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch →
    Branch: `main`, folder `/docs` → Save.**
 3. After a minute, check these open:
-   - <https://10000tails.github.io/mineral-hunting-app/privacy.html>
-   - <https://10000tails.github.io/mineral-hunting-app/support.html>
+   - <https://lknroberts.github.io/mineral-hunting-app/privacy.html>
+   - <https://lknroberts.github.io/mineral-hunting-app/support.html>
 
 If you host them elsewhere (e.g. your company website), update `src/config/links.ts`.
 
@@ -120,7 +120,7 @@ Copy-paste text — all within Apple's character limits.
 **Keywords** (100):
 `rockhounding,prospecting,gold,mining,minerals,geology,USGS,MRDS,claims,gems,crystals,rocks,metal`
 
-**Support URL:** `https://10000tails.github.io/mineral-hunting-app/support.html`
+**Support URL:** `https://lknroberts.github.io/mineral-hunting-app/support.html`
 
 **Marketing URL:** leave blank (optional)
 
@@ -162,7 +162,7 @@ a clean bar.
     the phone
   - Medical/wellness, gambling, contests, violence: **No**
   - Result should be **4+**.
-- Privacy Policy URL: `https://10000tails.github.io/mineral-hunting-app/privacy.html`
+- Privacy Policy URL: `https://lknroberts.github.io/mineral-hunting-app/privacy.html`
 
 **Pricing and Availability**
 - Price: **Free**
